@@ -1,8 +1,7 @@
 #Welcome to the Fastbuild wiki!
 Screenshots:  
-1.  
-2.
-
+![Fountain](https://github.com/panda2134/Fastbuild/blob/master/img/screenshot-2015-01-25-11-37.png)
+![Stone Brick House](https://github.com/panda2134/Fastbuild/blob/master/img/screenshot-2015-01-25-11-39_2.png)
 Items:  
 1.  
 2.  
