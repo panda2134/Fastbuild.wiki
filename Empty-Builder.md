@@ -1,5 +1,3 @@
-#Empty Builder
-
 Empty Builder is needed to craft the other builders.  
 
 Crafting
