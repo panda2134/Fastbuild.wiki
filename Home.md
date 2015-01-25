@@ -11,6 +11,6 @@ Stone Brick House
 
 Items
 -------------------------------------
-` Builder
-` Fountain Builder
-` Stone Brick House Builder
+* Builder  
+* Fountain Builder  
+* Stone Brick House Builder  
