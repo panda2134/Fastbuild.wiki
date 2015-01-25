@@ -12,5 +12,5 @@ Stone Brick House
 Items
 -------------------------------------
 * [Builder](https://github.com/panda2134/Fastbuild/wiki/Builder) 
-* Fountain Builder  
+* [Fountain Builder](https://github.com/panda2134/Fastbuild/wiki/Fountain-Builder)
 * Stone Brick House Builder  
